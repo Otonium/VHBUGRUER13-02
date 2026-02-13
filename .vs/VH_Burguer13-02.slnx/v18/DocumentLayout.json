@@ -1,0 +1,122 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\47786092803\\Desktop\\VH_Burguer13-02\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\47786092803\\Desktop\\VH_Burguer13-02\\VH_Burguer\\Repositories\\ProdutoRepository.cs||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:VH_Burguer\\Repositories\\ProdutoRepository.cs||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\47786092803\\Desktop\\VH_Burguer13-02\\VH_Burguer\\DTOs\\ProdutoDto\\LerProdutoDto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:VH_Burguer\\DTOs\\ProdutoDto\\LerProdutoDto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\47786092803\\Desktop\\VH_Burguer13-02\\VH_Burguer\\Interfaces\\IProdutoRepository.cs||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:VH_Burguer\\Interfaces\\IProdutoRepository.cs||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\47786092803\\Desktop\\VH_Burguer13-02\\VH_Burguer\\DTOs\\ProdutoDto\\CriarProdutoDto.cs||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:VH_Burguer\\DTOs\\ProdutoDto\\CriarProdutoDto.cs||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\47786092803\\Desktop\\VH_Burguer13-02\\VH_Burguer\\Contexts\\VH_BurguerContext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:VH_Burguer\\Contexts\\VH_BurguerContext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\47786092803\\Desktop\\VH_Burguer13-02\\VH_Burguer\\Applications\\Services\\UsuarioService.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:VH_Burguer\\Applications\\Services\\UsuarioService.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "CriarProdutoDto.cs",
+              "DocumentMoniker": "C:\\Users\\47786092803\\Desktop\\VH_Burguer13-02\\VH_Burguer\\DTOs\\ProdutoDto\\CriarProdutoDto.cs",
+              "RelativeDocumentMoniker": "VH_Burguer\\DTOs\\ProdutoDto\\CriarProdutoDto.cs",
+              "ToolTip": "C:\\Users\\47786092803\\Desktop\\VH_Burguer13-02\\VH_Burguer\\DTOs\\ProdutoDto\\CriarProdutoDto.cs",
+              "RelativeToolTip": "VH_Burguer\\DTOs\\ProdutoDto\\CriarProdutoDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAB1AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-13T13:36:34.601Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "LerProdutoDto.cs",
+              "DocumentMoniker": "C:\\Users\\47786092803\\Desktop\\VH_Burguer13-02\\VH_Burguer\\DTOs\\ProdutoDto\\LerProdutoDto.cs",
+              "RelativeDocumentMoniker": "VH_Burguer\\DTOs\\ProdutoDto\\LerProdutoDto.cs",
+              "ToolTip": "C:\\Users\\47786092803\\Desktop\\VH_Burguer13-02\\VH_Burguer\\DTOs\\ProdutoDto\\LerProdutoDto.cs",
+              "RelativeToolTip": "VH_Burguer\\DTOs\\ProdutoDto\\LerProdutoDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-13T13:28:40.176Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ProdutoRepository.cs",
+              "DocumentMoniker": "C:\\Users\\47786092803\\Desktop\\VH_Burguer13-02\\VH_Burguer\\Repositories\\ProdutoRepository.cs",
+              "RelativeDocumentMoniker": "VH_Burguer\\Repositories\\ProdutoRepository.cs",
+              "ToolTip": "C:\\Users\\47786092803\\Desktop\\VH_Burguer13-02\\VH_Burguer\\Repositories\\ProdutoRepository.cs",
+              "RelativeToolTip": "VH_Burguer\\Repositories\\ProdutoRepository.cs",
+              "ViewState": "AgIAAF8AAAAAAAAAAADgv3AAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-13T11:35:56.564Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "IProdutoRepository.cs",
+              "DocumentMoniker": "C:\\Users\\47786092803\\Desktop\\VH_Burguer13-02\\VH_Burguer\\Interfaces\\IProdutoRepository.cs",
+              "RelativeDocumentMoniker": "VH_Burguer\\Interfaces\\IProdutoRepository.cs",
+              "ToolTip": "C:\\Users\\47786092803\\Desktop\\VH_Burguer13-02\\VH_Burguer\\Interfaces\\IProdutoRepository.cs",
+              "RelativeToolTip": "VH_Burguer\\Interfaces\\IProdutoRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-13T11:28:08.847Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "UsuarioService.cs",
+              "DocumentMoniker": "C:\\Users\\47786092803\\Desktop\\VH_Burguer13-02\\VH_Burguer\\Applications\\Services\\UsuarioService.cs",
+              "RelativeDocumentMoniker": "VH_Burguer\\Applications\\Services\\UsuarioService.cs",
+              "ToolTip": "C:\\Users\\47786092803\\Desktop\\VH_Burguer13-02\\VH_Burguer\\Applications\\Services\\UsuarioService.cs",
+              "RelativeToolTip": "VH_Burguer\\Applications\\Services\\UsuarioService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-13T11:16:15.103Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "VH_BurguerContext.cs",
+              "DocumentMoniker": "C:\\Users\\47786092803\\Desktop\\VH_Burguer13-02\\VH_Burguer\\Contexts\\VH_BurguerContext.cs",
+              "RelativeDocumentMoniker": "VH_Burguer\\Contexts\\VH_BurguerContext.cs",
+              "ToolTip": "C:\\Users\\47786092803\\Desktop\\VH_Burguer13-02\\VH_Burguer\\Contexts\\VH_BurguerContext.cs",
+              "RelativeToolTip": "VH_Burguer\\Contexts\\VH_BurguerContext.cs",
+              "ViewState": "AgIAAGAAAAAAAAAAAAAAAJIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-13T11:14:13.58Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

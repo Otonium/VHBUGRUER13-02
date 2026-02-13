@@ -1,0 +1,15 @@
+{
+  "ExpandedNodes": [
+    "",
+    "\\VH_Burguer",
+    "\\VH_Burguer\\Applications",
+    "\\VH_Burguer\\Applications\\Services",
+    "\\VH_Burguer\\Contexts",
+    "\\VH_Burguer\\DTOs",
+    "\\VH_Burguer\\DTOs\\ProdutoDto",
+    "\\VH_Burguer\\Interfaces",
+    "\\VH_Burguer\\Repositories"
+  ],
+  "SelectedNode": "\\VH_Burguer\\DTOs\\ProdutoDto\\CriarProdutoDto.cs",
+  "PreviewInSolutionExplorer": false
+}
